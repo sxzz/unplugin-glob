@@ -57,7 +57,7 @@
     "unplugin-utils": "^0.3.1"
   },
   "devDependencies": {
-    "@sxzz/eslint-config": "^8.2.1",
+    "@sxzz/eslint-config": "^9.0.0",
     "@sxzz/prettier-config": "^2.3.1",
     "@sxzz/test-utils": "^0.5.18",
     "@types/node": "^26.0.0",
